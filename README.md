@@ -1,16 +1,23 @@
-# Interview Preparation Tracker
+# Engineering Interview Roadmap
 
-A static, responsive interview-topic tracker for GitHub Pages.
+## Files
+- `index.html`: responsive interview preparation tracker.
+- `topics.json`: editable roadmap data (topic names and sections).
 
-## Deploy
-1. Upload `index.html` to the root of your GitHub repository.
-2. Open **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Select branch `main`, folder `/ (root)`, then Save.
-5. Wait for GitHub Pages to publish the site.
+## Update topics
+Edit `topics.json`. Keep this structure:
+```json
+{
+  "version": 1,
+  "topics": [
+    {"topic": "Python fundamentals and syntax", "section": "1. Python Programming & Core Concepts"}
+  ]
+}
+```
+The page loads this file at runtime. No JavaScript changes are needed when adding, removing, or renaming topics.
 
-## Progress storage
-Progress is saved in this browser's `localStorage`. Use **Export progress** to download a JSON backup and **Import progress** to restore it in another browser/device. Clearing browser storage will remove local progress if it has not been exported.
+## Publish
+Commit both `index.html` and `topics.json` to the repository root. In GitHub Pages, use `main` and `/(root)`.
 
-## Topic content
-The topic list is embedded in `index.html`; editing it requires changing the `TOPICS` constant.
+## Progress
+Status changes are stored in browser localStorage. Use Export progress / Import progress to back up or move progress between browsers.
