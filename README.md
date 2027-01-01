@@ -1,7 +1,7 @@
-# Engineering Interview Roadmap
+# Learning Roadmap
 
 ## Files
-- `index.html`: responsive interview preparation tracker.
+- `index.html`: responsive learning tracker.
 - `topics.json`: editable roadmap data (topic names and sections).
 
 ## Update topics
